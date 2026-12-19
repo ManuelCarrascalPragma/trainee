@@ -91,7 +91,7 @@ Base: `/api/v1`
 | `/expenses` | POST, GET, GET `/{id}`, PUT `/{id}`, DELETE `/{id}` |
 | `/users/{id}/expense-summary?month=YYYY-MM` | GET: total, promedio, desglose por categoría y alerta de presupuesto |
 
-Estado: en construcción. Los endpoints se irán habilitando por tarea.
+Estado: `/users` ya está disponible. `/expenses` y el resumen se habilitan en las siguientes tareas.
 
 ## Documentación
 
