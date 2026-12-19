@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: expensetracker
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5433/expensetracker}
+    username: ${DB_USER:expensetracker}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
